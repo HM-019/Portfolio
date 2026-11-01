@@ -176,6 +176,11 @@
           <label for="cfMsg">Message</label>
           <textarea id="cfMsg" name="message" placeholder="What would you like to talk about?" required></textarea>
         </div>
+        <!-- Honeypot: invisible to humans, bots fill it in and FormSubmit rejects the message -->
+        <div class="hp-field" aria-hidden="true">
+          <label for="cfHoney">Leave this field empty</label>
+          <input type="text" id="cfHoney" name="_honey" tabindex="-1" autocomplete="off"/>
+        </div>
         <input type="hidden" name="_subject" value="New Portfolio Message"/>
         <input type="hidden" name="_captcha" value="false"/>
         <input type="hidden" name="_template" value="table"/>

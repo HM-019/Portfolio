@@ -646,6 +646,7 @@ section:nth-child(even) { background: var(--bg-2); }
 .social-btn-text span:first-child { display: block; font-size: 0.88rem; font-weight: 600; margin-bottom: 2px; }
 .social-btn-text span:last-child { font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-display); }
 .contact-form { display: flex; flex-direction: column; gap: 16px; }
+.hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; opacity: 0; pointer-events: none; }
 .form-group { display: flex; flex-direction: column; gap: 8px; }
 .form-group label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-secondary); }
 .form-group input,

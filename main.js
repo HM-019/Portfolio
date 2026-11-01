@@ -415,6 +415,14 @@ function initForm() {
   const form = document.getElementById('contactForm');
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
+    const success = document.getElementById('formSuccess');
+    // Honeypot filled in => bot. Pretend it worked, but send nothing.
+    if (form.elements['_honey'] && form.elements['_honey'].value) {
+      success.style.display = 'block';
+      success.textContent = '✓ Thank you! Your message has been sent.';
+      form.reset();
+      return;
+    }
     const btn = form.querySelector('.btn-submit');
     btn.disabled = true;
     btn.textContent = 'Sending...';
@@ -425,7 +433,6 @@ function initForm() {
         body: formData,
         headers: { 'Accept': 'application/json' }
       });
-      const success = document.getElementById('formSuccess');
       success.style.display = 'block';
       success.textContent = '✓ Thank you! Your message has been sent.';
       form.reset();
