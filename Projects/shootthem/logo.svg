@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Shoot Them</title>
+  <!-- an egg caught in the sights -->
+  <circle cx="60" cy="60" r="38" stroke="#F0F4FF" stroke-width="3"/>
+  <path d="M60 12v14M60 94v14M12 60h14M94 60h14" stroke="#F0F4FF" stroke-width="3"/>
+  <path class="acc" d="M60 38c9 0 15 10 15 20a15 15 0 0 1-30 0c0-10 6-20 15-20z" stroke="#7CFFC4" stroke-width="3.5"/>
+  <path class="acc" d="M47 58l5-4 4 5 4-5 4 5 4-5 5 4" stroke="#7CFFC4" stroke-width="2.5"/>
+</svg>

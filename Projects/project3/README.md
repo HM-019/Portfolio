@@ -1,35 +1,25 @@
-# 💼 Job Aggregator
+# Job Aggregator
 
-Full-stack job and internship aggregation platform designed for students and junior developers.
+A platform that gathers internship and job offers for students and junior developers. EPITECH project.
 
-The platform centralizes real-world job offers from the WeLoveDevs API, provides advanced filtering and secure authentication, and simplifies job discovery through personalized dashboards and intelligent data processing.
+## What it does
 
-## 🏗️ Architecture
+Offers are collected from the WeLoveDevs API and shown in one place. You can create an account, filter and search the offers, save the ones you like and follow them from your dashboard. Admins manage users and offers.
 
-The project follows a modular microservice-inspired architecture:
+## Architecture
 
-- **Frontend**  
-  Responsive web interface built with HTML, CSS and JavaScript
+- **Front-end**: HTML, CSS and JavaScript
+- **API**: a Node.js and Express REST API for login, offers, users and admin tools, with JWT authentication
+- **Database**: MySQL for users, offers, saved jobs and statistics
+- **Data pipeline**: a Python script that collects the offers and normalises them before they are stored
+- **Translation**: a small Flask service that translates offers locally with Argos Translate
 
-- **Backend API**  
-  Node.js REST API handling authentication, offers, users, and admin management
+Everything runs with Docker.
 
-- **AI Service**  
-  Flask-based microservice using Argos Translate for lightweight local NLP translation features
+## Stack
 
-- **Database Layer**  
-  MySQL database storing users, offers, statistics, and saved jobs
-
-- **Data Pipeline**  
-  Python scraping and preprocessing system collecting and normalizing job offers from the WeLoveDevs API
-
-## 🚀 Features
-
-- Job aggregation from external APIs
-- JWT authentication system
-- Advanced filtering & search
-- AI-powered translation service
-- Personalized dashboards
-- Admin management interface
-- Secure REST API architecture
-- Dockerized full-stack deployment
+- Node.js, Express
+- MySQL
+- Python, Flask, Argos Translate
+- HTML / CSS / JavaScript
+- Docker

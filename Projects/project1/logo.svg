@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>CineBot</title>
+  <!-- a chat bubble cut from a strip of film: recommendations given in conversation -->
+  <path d="M20 26h80a6 6 0 0 1 6 6v46a6 6 0 0 1-6 6H52l-18 14V84H20a6 6 0 0 1-6-6V32a6 6 0 0 1 6-6z" stroke="#F0F4FF" stroke-width="3"/>
+  <path d="M26 35h6M42 35h6M58 35h6M74 35h6M90 35h6M26 75h6M42 75h6M58 75h6M74 75h6M90 75h6" stroke="#F0F4FF" stroke-width="3" opacity=".45"/>
+  <path class="acc" d="M53 46v18l15-9z" stroke="#7CFFC4" stroke-width="3.5"/>
+</svg>

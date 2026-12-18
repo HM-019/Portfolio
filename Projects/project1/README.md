@@ -1,39 +1,30 @@
-# 🎬 CineBot
+# CineBot
 
-AI-powered movie recommendation chatbot built during the Epitech ELIZA project.
+A chatbot that recommends films and series. EPITECH project (ELIZA).
 
-CineBot uses RAG (Retrieval-Augmented Generation) with LLaMA 3.2 and Ollama to generate personalized movie and series recommendations based on user preferences and natural language conversations.
+## What it does
 
-## 🏗️ Architecture
+You describe what you feel like watching, in your own words, and CineBot answers with suggestions and a short reason for each one. It works on a web page and as a Discord bot.
 
-The project follows a modular microservice-inspired architecture:
+## How it works
 
-- **Frontend**  
-  Responsive web interface built with HTML, CSS and JavaScript
+CineBot uses retrieval-augmented generation (RAG). The film and series data is turned into embeddings; for each question, the closest titles are retrieved first, then LLaMA 3.2 writes the answer from them. This keeps the suggestions tied to real titles instead of letting the model invent them.
 
-- **AI Backend**  
-  Flask server handling RAG-based recommendation generation
+The model runs locally through Ollama.
 
-- **Discord Bot**  
-  Python bot connected to the AI API for real-time recommendations
+## Architecture
 
-- **Data Layer**  
-  Multi-source movie datasets with vectorized embeddings for similarity search
+- **Web page**: HTML, CSS and JavaScript
+- **API**: a Flask server that handles retrieval and generation
+- **Discord bot**: a Python bot that calls the same API
+- **Data**: several film datasets, indexed with LlamaIndex
 
-## 🚀 Features
+The whole project starts with Docker.
 
-- AI movie recommendations
-- RAG architecture
-- Discord bot integration
-- Responsive web interface
-- Dockerized deployment
+## Stack
 
-## 🛠️ Technologies
-
-- Python
-- Flask
+- Python, Flask
 - LlamaIndex
-- Ollama
-- LLaMA 3.2
+- Ollama, LLaMA 3.2
 - HTML / CSS / JavaScript
 - Docker

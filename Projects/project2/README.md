@@ -1,41 +1,23 @@
-# 🚄 TARDIS
+# TARDIS
 
-Machine learning dashboard for analyzing and predicting SNCF train delays using historical railway data.
+A dashboard that analyses SNCF train delays and predicts them. EPITECH project.
 
-TARDIS combines data analysis, predictive modeling, and interactive visualizations to help users better understand train delay patterns and estimate future delays.
+## What it does
 
-## 🏗️ Architecture
+TARDIS starts from historical SNCF data. It shows how delays are spread across routes and stations, lets you compare routes, and estimates how late a train is likely to be.
 
-The project follows a modular data science architecture:
+## How it is built
 
-- **Data Processing**  
-  Data cleaning, preprocessing, and feature engineering using Pandas and NumPy
+- **Data preparation**: cleaning the raw data, handling missing values and building features with Pandas and NumPy
+- **Model**: a scikit-learn regression model trained to predict the length of a delay
+- **Dashboard**: a Streamlit app with the analysis, the predictions and the charts
+- **Charts and map**: delay distributions, route comparisons and a map of the stations, using Matplotlib, Seaborn and Geopy
 
-- **Machine Learning Model**  
-  Scikit-learn regression model trained to predict train delay durations
-
-- **Interactive Dashboard**  
-  Streamlit web application displaying analytics, predictions, and visualizations
-
-- **Visualization Layer**  
-  Interactive charts, route comparisons, and geospatial train station mapping
-
-## 🚀 Features
-
-- Train delay prediction system
-- Interactive Streamlit dashboard
-- Delay distribution analysis
-- Route comparison visualizations
-- Geospatial station mapping
-- Historical SNCF data analysis
-
-## 🛠️ Technologies
+## Stack
 
 - Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
+- Pandas, NumPy
 - Scikit-learn
+- Matplotlib, Seaborn
 - Streamlit
 - Geopy

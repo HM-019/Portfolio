@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>SupportDesk</title>
+  <!-- a support ticket, watched by a monitoring trace -->
+  <path d="M22 34h76v15a11 11 0 0 0 0 22v15H22V71a11 11 0 0 0 0-22z" stroke="#F0F4FF" stroke-width="3"/>
+  <path d="M74 38v4M74 50v4M74 62v4M74 74v4" stroke="#F0F4FF" stroke-width="2.5" opacity=".45"/>
+  <path class="acc" d="M8 60h26l6-15 9 31 8-25 5 9h50" stroke="#7CFFC4" stroke-width="3.5"/>
+</svg>

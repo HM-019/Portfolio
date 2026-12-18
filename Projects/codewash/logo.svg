@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>CodeWash</title>
+  <!-- code braces around a drop of water: cleaning up existing code -->
+  <path d="M38 24c-9 0-12 5-12 13v10c0 7-4 11-10 13 6 2 10 6 10 13v10c0 8 3 13 12 13" stroke="#F0F4FF" stroke-width="3"/>
+  <path d="M82 24c9 0 12 5 12 13v10c0 7 4 11 10 13-6 2-10 6-10 13v10c0 8-3 13-12 13" stroke="#F0F4FF" stroke-width="3"/>
+  <path class="acc" d="M60 36c9 13 15 21 15 30a15 15 0 0 1-30 0c0-9 6-17 15-30z" stroke="#7CFFC4" stroke-width="3.5"/>
+  <path class="acc" d="M54 70a7 7 0 0 0 6 6" stroke="#7CFFC4" stroke-width="2.5"/>
+  <circle class="acc" cx="76" cy="34" r="3.5" stroke="#7CFFC4" stroke-width="2.5"/>
+  <circle class="acc" cx="84" cy="44" r="2" stroke="#7CFFC4" stroke-width="2"/>
+</svg>

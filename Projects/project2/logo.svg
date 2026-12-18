@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>TARDIS</title>
+  <!-- rails running to the horizon, under a clock: when will the train arrive -->
+  <path d="M52 64L26 106M68 64l26 42" stroke="#F0F4FF" stroke-width="3"/>
+  <path d="M47 74h26M40 86h40M32 99h56" stroke="#F0F4FF" stroke-width="3" opacity=".45"/>
+  <path d="M14 64h92" stroke="#F0F4FF" stroke-width="2" opacity=".3"/>
+  <circle class="acc" cx="60" cy="36" r="20" stroke="#7CFFC4" stroke-width="3.5"/>
+  <path class="acc" d="M60 25v11l8 6" stroke="#7CFFC4" stroke-width="3.5"/>
+</svg>

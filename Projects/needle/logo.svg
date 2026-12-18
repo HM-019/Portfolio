@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Needle in a Haystack</title>
+  <!-- one needle in the stack: a single fact found in a pile of open sources -->
+  <path d="M12 96c6-34 26-52 48-52s42 18 48 52z" stroke="#F0F4FF" stroke-width="3"/>
+  <g stroke="#F0F4FF" stroke-width="2.5" opacity=".4">
+    <path d="M30 88l4-14M44 90l2-22M58 89v-28M72 90l-2-22M86 88l-4-14M37 78l3-8M79 78l-3-8M51 72l1-8M65 72l-1-8"/>
+  </g>
+  <path class="acc" d="M50 84L94 26" stroke="#7CFFC4" stroke-width="3.5"/>
+  <path class="acc" d="M90 24c2-5 9-3 8 2l-3 4" stroke="#7CFFC4" stroke-width="3"/>
+</svg>

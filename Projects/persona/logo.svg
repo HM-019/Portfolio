@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Persona</title>
+  <!-- a chat bubble that folds into an envelope, fed by RSS -->
+  <path d="M28 26h64a8 8 0 0 1 8 8v40a8 8 0 0 1-8 8H50L34 96V82h-6a8 8 0 0 1-8-8V34a8 8 0 0 1 8-8z" stroke="#F0F4FF" stroke-width="3"/>
+  <path class="acc" d="M32 38l28 20 28-20" stroke="#7CFFC4" stroke-width="3.5"/>
+  <path class="acc" d="M86 74a8 8 0 0 0-8-8M92 74a14 14 0 0 0-14-14" stroke="#7CFFC4" stroke-width="2.5"/>
+  <circle class="acc-fill" cx="79" cy="73" r="2.2" fill="#7CFFC4"/>
+</svg>
