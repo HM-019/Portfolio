@@ -34,7 +34,7 @@
           '-------------------',
           `<span class="t-acc">Name</span>: ${esc(p.name)}`,
           `<span class="t-acc">School</span>: EPITECH Lyon, 2nd year`,
-          `<span class="t-acc">Focus</span>: Web · Automation · Applied AI`,
+          `<span class="t-acc">Focus</span>: Cybersecurity · Web · Automation`,
           `<span class="t-acc">Projects</span>: ${DATA.projects.length}`,
           `<span class="t-acc">Languages</span>: ${p.languages.map(l => L(l.name)).join(', ')}`,
           `<span class="t-acc">Theme</span>: ${esc(window.SITE_PREFS.accent)} / ${esc(window.SITE_PREFS.mode)}`

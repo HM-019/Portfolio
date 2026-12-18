@@ -7,8 +7,8 @@ const DATA = {
     title: { en: "Computer Science student, EPITECH Lyon", fr: "Étudiant en informatique, EPITECH Lyon" },
     status: { en: "Looking for a 4-month internship from April", fr: "Recherche un stage de 4 mois à partir d'avril" },
     tagline: {
-      en: "Web development, automation and applied AI, with a focus on tests, code review and documentation.",
-      fr: "Développement web, automatisation et IA appliquée, avec une attention particulière aux tests, à la revue de code et à la documentation."
+      en: "Cybersecurity and web development, with a focus on tests, code review and documentation.",
+      fr: "Cybersécurité et développement web, avec une attention particulière aux tests, à la revue de code et à la documentation."
     },
     location: "Lyon, France",
     email: "hussamaghwan@gmail.com",
@@ -18,8 +18,8 @@ const DATA = {
     },
     about: [
       {
-        en: "I'm a second-year Computer Science student at EPITECH Lyon. I'm mostly interested in web development, automation and applied AI.",
-        fr: "Je suis en deuxième année du Bachelor Informatique à EPITECH Lyon. Je m'intéresse surtout au développement web, à l'automatisation et à l'IA appliquée."
+        en: "I'm a second-year Computer Science student at EPITECH Lyon. I'm most interested in cybersecurity, along with web development and automation.",
+        fr: "Je suis en deuxième année du Bachelor Informatique à EPITECH Lyon. Je m'intéresse surtout à la cybersécurité, ainsi qu'au développement web et à l'automatisation."
       },
       {
         en: "I'm comfortable working from the front-end to the back-end, I use Docker day to day, and I care about software quality: tests, code review and clear documentation.",
@@ -48,6 +48,8 @@ const DATA = {
   skills: [
     { group: "Languages", label: { en: "Languages", fr: "Langages" },
       items: ["Python", "Java", "JavaScript", "PHP", "SQL", "Bash", "HTML / CSS"] },
+    { group: "Security", label: { en: "Security", fr: "Sécurité" },
+      items: ["OSINT", { en: "SSRF protection", fr: "Protection SSRF" }, { en: "GDPR", fr: "RGPD" }] },
     { group: "Web & frameworks", label: { en: "Web & frameworks", fr: "Web & frameworks" },
       items: ["React", "Vite", "Tailwind CSS", "Node.js", "Electron", { en: "REST APIs", fr: "API REST" }, "AJAX"] },
     { group: "Data", label: { en: "Data", fr: "Données" },
@@ -57,9 +59,7 @@ const DATA = {
     { group: "AI", label: { en: "AI", fr: "IA" },
       items: [{ en: "AI agents", fr: "Agents IA" }, "Tool calling", { en: "Ollama (local LLMs)", fr: "Ollama (LLM en local)" }] },
     { group: "Quality & testing", label: { en: "Quality & testing", fr: "Qualité & tests" },
-      items: ["Vitest", "ESLint", "Prettier", { en: "Refactoring", fr: "Refactorisation" }] },
-    { group: "Security", label: { en: "Security", fr: "Sécurité" },
-      items: ["OSINT", { en: "SSRF protection", fr: "Protection SSRF" }, { en: "GDPR", fr: "RGPD" }] }
+      items: ["Vitest", "ESLint", "Prettier", { en: "Refactoring", fr: "Refactorisation" }] }
   ],
 
   education: [
@@ -104,6 +104,24 @@ const DATA = {
       stack: ["Node.js", "Express", "Wazuh", "Prometheus", "Grafana", "Docker Compose"],
       logo: "Projects/supportdesk/logo.svg", screenshots: [],
       readme: "Projects/supportdesk/README", code: null
+    },
+    {
+      short: "Needle in a Haystack",
+      title: { en: "Needle in a Haystack: an OSINT investigation", fr: "Needle in a Haystack : une enquête OSINT" },
+      context: { en: "EPITECH project", fr: "Projet EPITECH" },
+      summary: {
+        en: "Someone was using a client's car. The job was to find out who, using only public sources and without contacting anyone.",
+        fr: "Quelqu'un utilisait la voiture d'un client. Il fallait découvrir qui, uniquement à partir de sources publiques et sans contacter personne."
+      },
+      points: [
+        { en: "Followed the intelligence cycle and tested seven hypotheses, each with a stated confidence level.",
+          fr: "Suivi du cycle du renseignement et test de sept hypothèses, chacune avec un niveau de confiance." },
+        { en: "Delivered a client report, a Mermaid mind map and 55 dated screenshots, each linked to its source.",
+          fr: "Livraison d'un rapport client, d'une carte mentale Mermaid et de 55 captures datées, chacune liée à sa source." }
+      ],
+      stack: ["OSINT", { en: "Source analysis", fr: "Analyse de sources" }, { en: "Report writing", fr: "Rédaction de rapport" }],
+      logo: "Projects/needle/logo.svg", screenshots: [],
+      readme: "Projects/needle/README", code: null
     },
     {
       short: "Persona",
@@ -167,24 +185,6 @@ const DATA = {
       logo: "Projects/shootthem/logo.svg",
       screenshots: ["Projects/shootthem/1.webp", "Projects/shootthem/2.webp", "Projects/shootthem/3.webp", "Projects/shootthem/4.webp", "Projects/shootthem/5.webp"],
       readme: "Projects/shootthem/README", code: null
-    },
-    {
-      short: "Needle in a Haystack",
-      title: { en: "Needle in a Haystack: an OSINT investigation", fr: "Needle in a Haystack : une enquête OSINT" },
-      context: { en: "EPITECH project", fr: "Projet EPITECH" },
-      summary: {
-        en: "Someone was using a client's car. The job was to find out who, using only public sources and without contacting anyone.",
-        fr: "Quelqu'un utilisait la voiture d'un client. Il fallait découvrir qui, uniquement à partir de sources publiques et sans contacter personne."
-      },
-      points: [
-        { en: "Followed the intelligence cycle and tested seven hypotheses, each with a stated confidence level.",
-          fr: "Suivi du cycle du renseignement et test de sept hypothèses, chacune avec un niveau de confiance." },
-        { en: "Delivered a client report, a Mermaid mind map and 55 dated screenshots, each linked to its source.",
-          fr: "Livraison d'un rapport client, d'une carte mentale Mermaid et de 55 captures datées, chacune liée à sa source." }
-      ],
-      stack: ["OSINT", { en: "Source analysis", fr: "Analyse de sources" }, { en: "Report writing", fr: "Rédaction de rapport" }],
-      logo: "Projects/needle/logo.svg", screenshots: [],
-      readme: "Projects/needle/README", code: null
     },
     {
       short: "CineBot",

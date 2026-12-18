@@ -25,7 +25,7 @@
       'about.label': '01 / About', 'about.title': 'About me', 'about.photo': 'Portrait of Hussam Majid',
       'fact.based': 'Based in', 'fact.studying': 'Studying', 'fact.studyingValue': 'Bachelor in Computer Science, EPITECH Lyon (2nd year)',
       'fact.looking': 'Looking for', 'fact.lookingValue': 'A 4-month internship, starting in April',
-      'fact.interests': 'Interests', 'fact.interestsValue': 'Web development, automation, applied AI', 'fact.langs': 'Languages',
+      'fact.interests': 'Interests', 'fact.interestsValue': 'Cybersecurity, web development, automation', 'fact.langs': 'Languages',
 
       'skills.label': '02 / Skills', 'skills.title': 'Technical skills',
       'skills.body': 'What I use in my projects, grouped the same way as on my CV.',
@@ -76,7 +76,7 @@
       'about.label': '01 / À propos', 'about.title': 'À propos de moi', 'about.photo': 'Portrait de Hussam Majid',
       'fact.based': 'Basé à', 'fact.studying': 'Formation', 'fact.studyingValue': 'Bachelor Informatique, EPITECH Lyon (2e année)',
       'fact.looking': 'Recherche', 'fact.lookingValue': "Un stage de 4 mois, à partir d'avril",
-      'fact.interests': "Centres d'intérêt", 'fact.interestsValue': 'Développement web, automatisation, IA appliquée', 'fact.langs': 'Langues',
+      'fact.interests': "Centres d'intérêt", 'fact.interestsValue': 'Cybersécurité, développement web, automatisation', 'fact.langs': 'Langues',
 
       'skills.label': '02 / Compétences', 'skills.title': 'Compétences techniques',
       'skills.body': "Ce que j'utilise dans mes projets, regroupé comme sur mon CV.",
